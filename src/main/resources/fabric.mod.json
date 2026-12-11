@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "rezero",
+  "version": "${version}",
+  "name": "Re:Zero - Another World",
+  "description": "A fantasy RPG expansion inspired by Re:Zero.",
+  "authors": [
+    "ReZero Another World contributors"
+  ],
+  "contact": {
+    "sources": "https://github.com/ast64LoL/rezeero"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.rezero.ReZeroMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

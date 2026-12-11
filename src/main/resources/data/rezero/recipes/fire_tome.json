@@ -1,0 +1,20 @@
+{
+  "pattern": [
+    " B ",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "item": "rezero:mana_crystal"
+    }
+  },
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "item": "rezero:fire_tome",
+    "count": 1
+  }
+}

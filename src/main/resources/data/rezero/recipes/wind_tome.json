@@ -1,0 +1,20 @@
+{
+  "pattern": [
+    " F ",
+    "FCF",
+    " F "
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:feather"
+    },
+    "C": {
+      "item": "rezero:mana_crystal"
+    }
+  },
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "item": "rezero:wind_tome",
+    "count": 1
+  }
+}

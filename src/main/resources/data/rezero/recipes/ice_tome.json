@@ -1,0 +1,20 @@
+{
+  "pattern": [
+    " S ",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:packed_ice"
+    },
+    "C": {
+      "item": "rezero:mana_crystal"
+    }
+  },
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "item": "rezero:ice_tome",
+    "count": 1
+  }
+}
